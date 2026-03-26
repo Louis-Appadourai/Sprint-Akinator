@@ -1,0 +1,16 @@
+<h1>QUIZ</h1>
+
+
+<div class="form-container">
+    <form method="post" class="form">
+        <p class="question"><?= htmlspecialchars($question['content']) ?></p>
+        <?php foreach ($options as $i => $option) : ?>
+            <div class="form-group answer">
+                <input type="radio" id="answer-<?= htmlspecialchars($option['id']) ?>" name="answer" value="<?= htmlspecialchars($option['id']) ?>">
+                <label for="answer-<?= htmlspecialchars($option['id']) ?>"><?= htmlspecialchars($option['content']) ?></label>
+            </div>
+        <?php endforeach; ?>
+        <button>Valider</button>
+        <a href="reset.php">Recommencer le quiz</a>
+    </form>
+</div>

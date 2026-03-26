@@ -1,0 +1,9 @@
+<h1>Résultat</h1>
+
+<div class="result-container">
+    <p>Je parie que tu pensais à... <strong><?= htmlspecialchars($result['name']) ?></strong></p>
+    <?php if (!empty($result['image'])): ?>
+        <img src="assets/images/<?= htmlspecialchars($result['image']) ?>" alt=<?= htmlspecialchars($result['name']) ?> />
+    <?php endif; ?>
+    <p><?= htmlspecialchars($result['description']) ?></p>
+</div>
